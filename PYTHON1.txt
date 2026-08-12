@@ -1,0 +1,15 @@
+#membuat class [cetak biru]
+class mobil:
+   def __init__(self,merk,warna):
+      self.merk = merk  # Atribut 
+      self.warna = warna  #Atribut
+
+def info(self):  # Method / Fuungs
+      return f''mobil {self.merk} Berw
+
+
+# Menbuat Object (wujud nyata)
+mobilku = mobil("TOYOTA" , "MERAH")
+
+#Memanggil Methode
+print(mobilku.info())  #Output: Mo
